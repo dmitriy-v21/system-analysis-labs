@@ -23,7 +23,8 @@ catalogs:
 products:
 - id: item_1b678f890bbe
   group: Напитки
-  name: Вода Ручеек Долина родников питьевая газированная 1.5л 5 · 263 отзыва В корзину
+  name: Вода Ручеек Долина родников питьевая газированная 1.5л 4.9 · 265 отзывов В
+    корзину
   url: https://magnit.ru/product/1599401684-rucheek_goryachiy_klyuch_2006_pitevaya_voda_gaz_1_5l?shopCode=992301&shopType=dostavka
 - id: item_a8b1646d183e
   group: Вода
@@ -35,12 +36,12 @@ products:
   url: https://magnit.ru/product/2400001913-svyatoy_istochnik_pitev_voda_gaz_1_5l_pl_but_ids_borjomi_6?shopCode=992301&shopType=dostavka
 - id: item_3460c45e37a2
   group: Напитки
-  name: Вода Ручеек Долина родников питьевая негазированная 5л 4.9 · 79 отзывов В
+  name: Вода Ручеек Долина родников питьевая негазированная 5л 4.9 · 87 отзывов В
     корзину
   url: https://magnit.ru/product/1000165728-rucheek_goryachiy_klyuch_2006_1_pitevaya_voda_negaz_5l?shopCode=992301&shopType=dostavka
 - id: item_262ec37e40b2
-  group: Напитки
-  name: Вода Горячий ключ №2000 минеральная газированная 1.5л 4.7 · 186 отзывов В
+  group: Вода
+  name: Вода Горячий ключ №2000 минеральная газированная 1.5л 4.8 · 187 отзывов В
     корзину
   url: https://magnit.ru/product/1000135250-goryachiy_klyuch_2000_min_vod_gaz1_5lpl_but_goryacheklyuchevskoy_6?shopCode=992301&shopType=dostavka
 - id: item_030e670aa6d1
@@ -52,9 +53,9 @@ products:
   name: Вода негазированная Святой Источник 5л 4.9 · 171 отзыв В корзину
   url: https://magnit.ru/product/1000099631-svyatoy_istochnik_pitevaya_voda_negaz_5l_pl_but_edelveys_l_2?shopCode=992301&shopType=dostavka
 - id: item_524ebf9de595
-  group: Напитки
-  name: Вода негазированная со вкусом лимона Святой Источник 1.5л 5 · 819 отзывов
-    В корзину
+  group: Вода
+  name: 11% 112,99 ₽ Вода негазированная со вкусом лимона Святой Источник 1.5л 4.9
+    · 826 отзывов В корзину
   url: https://magnit.ru/product/1000425308-svyatoy_istochnik_voda_pitevaya_limon_1_5l?shopCode=992301&shopType=dostavka
 - id: item_ae88cd6734fc
   group: Вода
@@ -68,11 +69,12 @@ products:
   url: https://magnit.ru/product/9821747005-kazbek_akva_mineraln_voda_gaz_1_5l_pl_but_agrofirma_fat_6?shopCode=992301&shopType=dostavka
 - id: item_d3027dfa05de
   group: Напитки
-  name: Вода Моя цена питьевая негазированная 5л 4.9 · 1475 отзывов В корзину
+  name: Вода питьевая негазированная Моя цена 5л 5 · 1534 отзыва В корзину
   url: https://magnit.ru/product/1000381367-voda_5l_plastikovaya_butylka_rossiya_2?shopCode=992301&shopType=dostavka
 - id: item_909fb3d0ed8b
   group: Напитки
-  name: 16% 59.99 ₽ Вода Сенежская питьевая газированная 1.5л 4.8 · 243 отзыва В корзину
+  name: 16% 59,99 ₽ Вода питьевая газированная Сенежская 1.5л 4.9 · 245 отзывов В
+    корзину
   url: https://magnit.ru/product/1009972541-voda_senezhskaya_mineralnaya_gazirovannaya_1_5l?shopCode=992301&shopType=dostavka
 - id: item_b3c658e98101
   group: Напитки
@@ -80,7 +82,7 @@ products:
   url: https://magnit.ru/product/9822000004-voda_kubay_pitevaya_gazirovannaya_1_5l?shopCode=992301&shopType=dostavka
 - id: item_e3682c4eb8c4
   group: Напитки
-  name: 19% 46,99 ₽ Вода Майкопская минеральная газированная 1.5л 4.9 · 179 отзывов
+  name: 10% 46,99 ₽ Вода Майкопская минеральная газированная 1.5л 4.9 · 179 отзывов
     В корзину
   url: https://magnit.ru/product/9899996495-maykopskaya_min_voda_gaz_1_5l_pl_but_limon_f_ka_maykopskaya_6?shopCode=992301&shopType=dostavka
 - id: item_59dc518ee21d
@@ -89,49 +91,48 @@ products:
   url: https://magnit.ru/product/1000329812-goryachiy_klyuch_2000_voda_mineralnaya_pitevaya_stolovaya_negazirovannaya_5l_plastikovaya_butylka_ay?shopCode=992301&shopType=dostavka
 - id: item_e1666c1f6e5f
   group: Вода
-  name: 16% 59.99 ₽ Вода Сенежская питьевая негазированная 1.5л 5 · 313 отзывов В
+  name: 16% 59,99 ₽ Вода Сенежская питьевая негазированная 1.5л 4.9 · 321 отзыв В
     корзину
   url: https://magnit.ru/product/1000145776-voda_senezhskaya_mineralnaya_negazirovannaya_1_5l?shopCode=992301&shopType=dostavka
 - id: item_5c070d99baf3
-  group: Напитки
-  name: 12% 56.99 ₽ Вода Аквалайн Для Ляль питьевая для детского питания негазированная
-    1.5л 5 · 88 отзывов В корзину
+  group: Вода
+  name: 12% 56,99 ₽ Вода Аквалайн Для Ляль питьевая для детского питания негазированная
+    1.5л 4.9 · 93 отзыва В корзину
   url: https://magnit.ru/product/1000372583-akvalayn_dlya_lyal_voda_pitevaya_d_detskogo_pitaniya_1_5l?shopCode=992301&shopType=dostavka
 - id: item_384c19e422f1
   group: Напитки
   name: Вода Легенда Гор Архыз природная негазированная 5л 5 · 86 отзывов В корзину
   url: https://magnit.ru/product/1000206544-legenda_gor_arkhyz_prirodnaya_voda_negaz_5l_pl_but_akvalayn_2?shopCode=992301&shopType=dostavka
 - id: item_55675575d7e2
-  group: Напитки
+  group: Вода
   name: 10% 119,99 ₽ Вода Аквалайн Для Ляль питьевая для детского питания негазированная
-    5л 5 · 162 отзыва В корзину
+    5л 4.9 · 165 отзывов В корзину
   url: https://magnit.ru/product/1000372584-akvalayn_voda_pitevaya_dlya_detskogo_pitaniya_negazirovannaya_prirodnaya_5l_5l_plastikovaya_butylka_?shopCode=992301&shopType=dostavka
 - id: item_8bd935c2cfe2
-  group: Напитки
-  name: 9% 109.99 ₽ Вода негазированная со вкусом вишни Святой Источник 1.5л 4.9 ·
-    165 отзывов В корзину
+  group: Вода
+  name: 9% 109,99 ₽ Вода негазированная со вкусом вишни Святой Источник 1.5л 4.8 ·
+    174 отзыва В корзину
   url: https://magnit.ru/product/1000584823-svyatoy_istochnik_voda_pitevaya_vishnya_1_5l_n_gaz_1_5l?shopCode=992301&shopType=dostavka
 - id: item_3aafe6e09393
-  group: Напитки
-  name: 10% 199.99 ₽ Вода Шишкин лес питьевая негазированная 5л 4.9 · 153 отзыва В
-    корзину
+  group: Вода
+  name: Вода Шишкин лес питьевая негазированная 5л 4.8 · 163 отзыва В корзину
   url: https://magnit.ru/product/9899996157-voda_shishkin_les_pitevaya_negazirovannaya_5l?shopCode=992301&shopType=dostavka
 - id: item_a3f3d733e0ca
   group: Вода
-  name: Вода Пилигрим негазированная 1.5л 4.9 · 171 отзыв В корзину
+  name: Вода Пилигрим негазированная 1.5л 4.9 · 183 отзыва В корзину
   url: https://magnit.ru/product/1522000001-piligrim_pitevaya_voda_negaz_1_5l_pl_but_merkuriy_6?shopCode=992301&shopType=dostavka
 - id: item_e16fbad3094f
   group: Вода
-  name: Вода Псыж минеральная лечебно-столовая природная газированная 1л 5 · 1593
-    отзыва В корзину
+  name: Вода Псыж минеральная лечебно-столовая природная газированная 1л 4.9 · 1612
+    отзывов В корзину
   url: https://magnit.ru/product/1000204590-voda_psyzh_mineralnaya_lechebno_stolovaya_gazirovannaya_1l?shopCode=992301&shopType=dostavka
 - id: item_aaf3702a572e
   group: Вода
   name: Вода негазированная Святой Источник Спортик 330мл 5 · 124 отзыва В корзину
   url: https://magnit.ru/product/1000339662-svyatoy_istochnik_voda_pitevaya_sportik_negazirovannaya_artezianskaya_vysshey_kategorii_0_33l_plasti?shopCode=992301&shopType=dostavka
 - id: item_4ef74ee302f4
-  group: Вода
-  name: Вода Легенда гор Архыз питьевая Магний и Кальций газированная 1.5л 4.7 · 94
+  group: Напитки
+  name: Вода Легенда гор Архыз питьевая Магний и Кальций газированная 1.5л 4.9 · 93
     отзыва В корзину
   url: https://magnit.ru/product/1000353855-legenda_gor_arkhyz_voda_pitevaya_stolovaya_gazirovannaya_prirodnaya_mineralnaya_obogashchennaya_magn?shopCode=992301&shopType=dostavka
 - id: item_3825b0b94f9d
@@ -139,18 +140,18 @@ products:
   name: Вода Моя цена питьевая газированная 1.5л 4.9 · 96 отзывов В корзину
   url: https://magnit.ru/product/1000279108-moya_tsena_voda_pitevaya_gaz_1_5l_pl_but_rossiya_6?shopCode=992301&shopType=dostavka
 - id: item_eeacdcb19529
-  group: Вода
-  name: Вода Легенда гор Архыз минеральная природная газированная 1.5л 4.8 · 172 отзыва
+  group: Напитки
+  name: Вода Легенда гор Архыз минеральная природная газированная 1.5л 4.9 · 180 отзывов
     В корзину
   url: https://magnit.ru/product/1000226645-voda_legenda_gor_arkhyz_mineralnaya_gazirovannaya_1_5l?shopCode=992301&shopType=dostavka
 - id: item_8d38722a0c8c
   group: Вода
-  name: Вода Моя цена питьевая негазированная 1.5л 4.9 · 79 отзывов В корзину
+  name: Вода Моя цена питьевая негазированная 1.5л 4.9 · 85 отзывов В корзину
   url: https://magnit.ru/product/1000279107-moya_tsena_voda_pitevaya_n_gaz_1_5l_pl_but_rossiya_6?shopCode=992301&shopType=dostavka
 - id: item_c9326ae6cd27
   group: Вода
-  name: 17% 89.99 ₽ Вода Новокумская Минеральная целебная лечебно-столовая природная
-    1.5л 4.8 · 142 отзыва В корзину
+  name: 17% 89,99 ₽ Вода Новокумская Минеральная целебная лечебно-столовая природная
+    1.5л 4.9 · 148 отзывов В корзину
   url: https://magnit.ru/product/1000585668-novokumskaya_min_voda_tseleb_lech_stol_prir_1_5l?shopCode=992301&shopType=dostavka
 - id: item_d70b1fadc190
   group: Вода
@@ -175,11 +176,11 @@ products:
   url: https://magnit.ru/catalog/63797-testmmsoki_i_morsy
 - id: item_a1133123b0c3
   group: Соки
-  name: Сок Сады Придонья Мультифрукт 200мл 4.8 · 60 отзывов В корзину
+  name: Сок Сады Придонья Мультифрукт 200мл 4.9 · 60 отзывов В корзину
   url: https://magnit.ru/product/9899996043-sok_sady_pridonya_multifruktovyy_200ml?shopCode=992301&shopType=dostavka
 - id: item_17aeda1e90b9
   group: Соки
-  name: Нектар Ладушки Мультифруктовый 200мл 5 · 48 отзывов В корзину
+  name: Нектар Ладушки Мультифруктовый 200мл 4.9 · 48 отзывов В корзину
   url: https://magnit.ru/product/8000032170-ladushki_nektar_multifruktovyy_0_2l_t_pak?shopCode=992301&shopType=dostavka
 - id: item_e1ffb7050c5a
   group: Соки
@@ -187,11 +188,11 @@ products:
   url: https://magnit.ru/product/1000214897-sok_sady_pridonya_yabloko_pryamogo_otzhima_125ml?shopCode=992301&shopType=dostavka
 - id: item_678467c897eb
   group: Соки
-  name: Сок Дары Кубани Яблочный с 4 месяцев 200мл 5 · 100 отзывов В корзину
+  name: Сок Яблочный с 4 месяцев Дары Кубани 200мл 4.8 · 99 отзывов В корзину
   url: https://magnit.ru/product/1000293186-dary_kubani_sok_yabl_vosstan_osvet_s4mes_0_2l_tetra_pak_ooo_yuzhnaya_sokovaya_kompaniya_15?shopCode=992301&shopType=dostavka
 - id: item_f3cadaaab22a
   group: Соки
-  name: Сок Сады Придонья Яблоко-вишня 125мл 4.9 · 87 отзывов В корзину
+  name: Сок Яблоко-вишня Сады Придонья 125мл 5 · 88 отзывов В корзину
   url: https://magnit.ru/product/1000248525-sok_sady_pridonya_yabloko_i_vishnya_125ml?shopCode=992301&shopType=dostavka
 - id: item_cef49fdfe7ea
   group: Соки
@@ -199,15 +200,15 @@ products:
   url: https://magnit.ru/product/1000380333-dary_kubani_sok_yablochnyy_s_4_mes_0_2l_tetra_pak_ooo_yuzhnaya_sokovaya_kompaniya_15?shopCode=992301&shopType=dostavka
 - id: item_5cbea9f2bfd7
   group: Соки
-  name: Сок Дары Кубани яблоко-виноград с 6 месяцев 200мл 4.9 · 46 отзывов В корзину
+  name: Сок Дары Кубани яблоко-виноград с 6 месяцев 200мл 4.8 · 45 отзывов В корзину
   url: https://magnit.ru/product/1000356716-dary_kubani_sok_yablochno_vinogradnyy_vosstanovlennyy_osvetlennyy_s_6_mesyatsev_0_2l_tetra_pak_ooo_yu?shopCode=992301&shopType=dostavka
 - id: item_30f13f9dda87
   group: Соки
-  name: Сок Дары Кубани Яблоко и груша с 5 месяцев 200мл 4.8 · 72 отзыва В корзину
+  name: Сок Яблоко и груша с 5 месяцев Дары Кубани 200мл 4.9 · 75 отзывов В корзину
   url: https://magnit.ru/product/1000302719-dary_kubani_sok_yabl_grush_voss_osv_s_5mes_0_2l_tetra_pak_ooo_yuzhnaya_sokovaya_kompaniya_15?shopCode=992301&shopType=dostavka
 - id: item_50e642d61d4d
   group: Соки
-  name: Сок Сады Придонья Зеленое яблоко 200мл 4.9 · 161 отзыв В корзину
+  name: Сок Сады Придонья Зеленое яблоко 200мл 4.8 · 166 отзывов В корзину
   url: https://magnit.ru/product/9899996041-sok_sady_pridonya_zelenoe_yabloko_200ml?shopCode=992301&shopType=dostavka
 - id: item_e8ea7466c447
   group: Соки
@@ -215,15 +216,15 @@ products:
   url: https://magnit.ru/product/1000400183-dary_kubani_sok_yablochno_vishnevyy_125ml_t_pak?shopCode=992301&shopType=dostavka
 - id: item_677274983389
   group: Соки
-  name: Сок Дары Кубани Мультифрукт с 6 месяцев 200мл 5 · 26 отзывов В корзину
+  name: Сок Мультифрукт с 6 месяцев Дары Кубани 200мл 4.8 · 26 отзывов В корзину
   url: https://magnit.ru/product/1000302717-dary_kubani_sok_multif_voss_s_6mes_0_2l_tetra_pak_ooo_yuzhnaya_sokovaya_kompaniya_15?shopCode=992301&shopType=dostavka
 - id: item_5d1dd418024a
   group: Соки
-  name: Сок Дары Кубани Яблочно-шиповниковый 125мл 4.7 · 63 отзыва В корзину
+  name: Сок Дары Кубани Яблочно-шиповниковый 125мл 4.8 · 63 отзыва В корзину
   url: https://magnit.ru/product/1000400185-dary_kubani_sok_yablochno_shipovnikovyy_125ml_t_pak?shopCode=992301&shopType=dostavka
 - id: item_5b8072d7549c
   group: Соки
-  name: Сок Дары Кубани Яблочный 125мл 4.8 · 62 отзыва В корзину
+  name: Сок Дары Кубани Яблочный 125мл 4.9 · 62 отзыва В корзину
   url: https://magnit.ru/product/1000400181-dary_kubani_sok_yablochnyy_125ml_t_pak?shopCode=992301&shopType=dostavka
 - id: item_80ed6b72882a
   group: Соки
@@ -232,7 +233,7 @@ products:
   url: https://magnit.ru/product/1000302718-dary_kubani_sok_yabl_persik_s_myak_s_5mes_0_2l_t_pak_yusk_15?shopCode=992301&shopType=dostavka
 - id: item_067dc5cbc031
   group: Соки
-  name: Сок Дары Кубани яблоко-вишня с 5 месяцев 200мл 4.9 · 28 отзывов В корзину
+  name: Сок Дары Кубани яблоко-вишня с 5 месяцев 200мл 4.9 · 29 отзывов В корзину
   url: https://magnit.ru/product/1000302716-sok_dary_kubani_yabloko_vishnya_s_5_mes_200ml?shopCode=992301&shopType=dostavka
 - id: item_eb9a493cf199
   group: Соки
@@ -241,7 +242,7 @@ products:
   url: https://magnit.ru/product/1000315848-sady_pridonya_nektar_tykva_myak_s_5mes_0_2l_steklyannaya_butylka_sady_pridonya_oao_8?shopCode=992301&shopType=dostavka
 - id: item_78838afa01f3
   group: Соки
-  name: Нектар Дары Кубани банановый с мякотью 200мл 4.7 · 33 отзыва В корзину
+  name: Нектар Дары Кубани банановый с мякотью 200мл 4.8 · 34 отзыва В корзину
   url: https://magnit.ru/product/1000400180-dary_kubani_nektar_bananovyy_s_myakotyu_200ml_t_pak_yusk?shopCode=992301&shopType=dostavka
 - id: item_9f4e3c12010d
   group: Соки
@@ -262,7 +263,7 @@ products:
   url: https://magnit.ru/product/1059990378-sok_sady_pridonya_yabl_shipovnik_125ml?shopCode=992301&shopType=dostavka
 - id: item_d1d98e00af73
   group: Соки
-  name: Сок Сады Придонья Яблоко-виноград 125мл 4.9 · 1 отзыв В корзину
+  name: 37% 31,98 ₽ Сок Сады Придонья Яблоко-виноград 125мл 4.9 · 1 отзыв В корзину
   url: https://magnit.ru/product/1000248524-sok_sady_pridonya_yabloko_vinograd_125ml?shopCode=992301&shopType=dostavka
 - id: item_43d8b0d208d2
   group: Соки
@@ -274,7 +275,7 @@ products:
   url: https://magnit.ru/product/1059990474-sok_frutonyanya_yabloko_osvetlennyy_bez_sakhara_200ml?shopCode=992301&shopType=dostavka
 - id: item_c1a9d2c2ffaa
   group: Вода
-  name: Минеральная вода газированная Рычал-Су 500мл 4.9 · 207 отзывов В корзину
+  name: Минеральная вода газированная Рычал-Су 500мл 5 · 208 отзывов В корзину
   url: https://magnit.ru/product/3272102701-voda_rychal_su_mineralnaya_gazirovannaya_500ml?shopCode=992301&shopType=dostavka
 - id: item_dfe835d63f5a
   group: Вода
@@ -298,7 +299,7 @@ products:
   url: https://magnit.ru/product/1000533530-moy_sok_zel_yabl_osvet_s_4mes_0_125l_t_pak?shopCode=992301&shopType=dostavka
 - id: item_8da5dd73c720
   group: Соки
-  name: Сок Сады Придонья Яблоко прямого отжима 200мл 4.9 · 110 отзывов В корзину
+  name: Сок Сады Придонья Яблоко прямого отжима 200мл 4.9 · 114 отзывов В корзину
   url: https://magnit.ru/product/9899996042-sok_sady_pridonya_yabloko_pryamoy_otzhim_200ml?shopCode=992301&shopType=dostavka
 - id: item_c6aec771777e
   group: Вода и напитки — дополнительный каталог
@@ -307,7 +308,7 @@ products:
   url: https://magnit.ru/product/1000527653-premiere_of_taste_nektar_greypfrut_mandarin_0_95l_t_pak?shopCode=992301&shopType=dostavka
 - id: item_d6229071e37d
   group: Напитки
-  name: 18% 179,99 ₽ Нектар манговый Premiere of taste 1л 4.7 · 75 отзывов В корзину
+  name: 18% 179,99 ₽ Нектар манговый Premiere of taste 1л 4.8 · 77 отзывов В корзину
   url: https://magnit.ru/product/1000526134-premiere_of_taste_nektar_mango_1l_st_but?shopCode=992301&shopType=dostavka
 - id: item_8403af5bd8c2
   group: Напитки
@@ -323,20 +324,21 @@ products:
   name: 32% 199.99 ₽ Сок Яблочный Premiere of Taste 950мл 4.6 · 28 отзывов В корзину
   url: https://magnit.ru/product/1000527654-premiere_of_taste_sok_yabloko_0_95l_t_pak?shopCode=992301&shopType=dostavka
 - id: item_7f36a780b7af
-  group: Напитки
-  name: Компот из клубники Premiere of Taste 1л 4.7 · 3 отзыва В корзину
+  group: Вода и напитки — дополнительный каталог
+  name: 21% 239,99 ₽ Компот из клубники Premiere of Taste 1л 4.7 · 3 отзыва В корзину
   url: https://magnit.ru/product/1000566404-premiere_of_taste_kompot_iz_klubniki_1l_st_b?shopCode=992301&shopType=dostavka
 - id: item_2ba8379d77b0
-  group: Напитки
-  name: Компот из малины и черной смородины Premiere of Taste 1л 4.7 · 1 отзыв В корзину
+  group: Вода и напитки — дополнительный каталог
+  name: 21% 239,99 ₽ Компот из малины и черной смородины Premiere of Taste 1л 4.7
+    · 1 отзыв В корзину
   url: https://magnit.ru/product/1000566405-premiere_of_taste_kompot_iz_maliny_i_chern_smorod_1l_st_b?shopCode=992301&shopType=dostavka
 - id: item_9fbf96dc958d
-  group: Напитки
-  name: Компот из вишни Premiere of Taste 1л 4.9 · 3 отзыва В корзину
+  group: Вода и напитки — дополнительный каталог
+  name: 21% 239,99 ₽ Компот из вишни Premiere of Taste 1л 4.9 · 3 отзыва В корзину
   url: https://magnit.ru/product/1000566403-premiere_of_taste_kompot_iz_vishni_1l_st_b?shopCode=992301&shopType=dostavka
 - id: item_7b947da9fc75
-  group: Напитки
-  name: Компот из айвы Premiere of Taste 1л 4.9 · 6 отзывов В корзину
+  group: Вода и напитки — дополнительный каталог
+  name: 21% 239,99 ₽ Компот из айвы Premiere of Taste 1л 4.7 · 8 отзывов В корзину
   url: https://magnit.ru/product/1000566402-premiere_of_taste_kompot_iz_ayvy_1l_st_b?shopCode=992301&shopType=dostavka
 - id: item_1497a8558d9e
   group: Напитки
@@ -344,7 +346,7 @@ products:
   url: https://magnit.ru/product/9899996409-starominskiy_kvas_traditsionnyy_pasterizovanyy_1_5l_priboy_6?shopCode=992301&shopType=dostavka
 - id: item_c509731305b4
   group: Вода и напитки — дополнительный каталог
-  name: 9% 164,99 ₽ Напиток Черноголовка Кола 2л 4.9 · 1347 отзывов В корзину
+  name: 9% 164,99 ₽ Напиток Черноголовка Кола 2л 4.8 · 1360 отзывов В корзину
   url: https://magnit.ru/product/1000431577-chernogolovka_napit_kola_b_a_sil_gaz_2l_pl_but_akvalayf?shopCode=992301&shopType=dostavka
 - id: item_ef0b9f21ced4
   group: Напитки
@@ -363,21 +365,21 @@ products:
   name: Квас Очаковский двойного брожения 2л 4.9 · 1623 отзыва В корзину
   url: https://magnit.ru/product/3272430018-kvas_ochakovskiy_2l?shopCode=992301&shopType=dostavka
 - id: item_a482fab5836e
-  group: Вода и напитки — дополнительный каталог
-  name: 11% 169,99 ₽ Напиток Черноголовка Лимонад 2л 4.9 · 800 отзывов В корзину
+  group: Лимонады и газировка
+  name: 11% 169,99 ₽ Напиток Черноголовка Лимонад 2л 4.8 · 804 отзыва В корзину
   url: https://magnit.ru/product/1000156240-chernogolovka_napitok_limonad_gaz_2l_pet_akvalayf_pk_6?shopCode=992301&shopType=dostavka
 - id: item_ef8a039250f3
   group: Лимонады и газировка
-  name: 26% 199,99 ₽ Газированный напиток Лимон-лайм Frustyle 2л 5 · 394 отзыва В
-    корзину
+  name: 26% 199,99 ₽ Газированный напиток Лимон-лайм Frustyle 2л 4.9 · 395 отзывов
+    В корзину
   url: https://magnit.ru/product/1000447041-frustyle_napit_limon_laym_b_a_sil_gaz_p_b_2_l_pepsiko?shopCode=992301&shopType=dostavka
 - id: item_b2327936f332
   group: Лимонады и газировка
-  name: Напиток Бавария Тархун 1,5л 4.8 · 32 отзыва В корзину
+  name: Напиток Бавария Тархун 1,5л 4.8 · 33 отзыва В корзину
   url: https://magnit.ru/product/1000507462-bavariya_napitok_tarkhun_gaz_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_f37d141c8bcf
   group: Лимонады и газировка
-  name: 11% 169,99 ₽ Напиток Черноголовка Тархун 2л 4.8 · 427 отзывов В корзину
+  name: 11% 169,99 ₽ Напиток Черноголовка Тархун 2л 5 · 430 отзывов В корзину
   url: https://magnit.ru/product/9858700005-napitok_tarkhun_napitki_iz_chernogolovki_gazirovannyy_2l?shopCode=992301&shopType=dostavka
 - id: item_54c1eabc2884
   group: Лимонады и газировка
@@ -399,22 +401,22 @@ products:
   url: https://magnit.ru/product/1000272579-napitki_iz_chernogolovki_tarkhun_gaz_1_5?shopCode=992301&shopType=dostavka
 - id: item_79aa4910a1a5
   group: Холодный чай и кофе
-  name: Напиток Фрутмотив Ice Tea Чай зеленый холодный Малина 1.5л 4.9 · 241 отзыв
-    В корзину
+  name: 11% 179,99 ₽ Напиток Фрутмотив Ice Tea Чай зеленый холодный Малина 1.5л 4.8
+    · 245 отзывов В корзину
   url: https://magnit.ru/product/1000514573-frutmotiv_icetea_napitok_zelenyy_chay_malina_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_9777807fe22a
   group: Холодный чай и кофе
-  name: Напиток Фрутмотив Ice Tea Чай черный холодный Лесные ягоды 1.5л 4.8 · 153
-    отзыва В корзину
+  name: 11% 179,99 ₽ Напиток Фрутмотив Ice Tea Чай черный холодный Лесные ягоды 1.5л
+    4.7 · 157 отзывов В корзину
   url: https://magnit.ru/product/1000514572-frutmotiv_icetea_napitok_chern_chay_lesnye_yagody_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_2ef43bedeb73
   group: Холодный чай и кофе
-  name: Напиток Фрутмотив Ice Tea Зеленый чай Клубника и алоэ вера 1.5л 4.9 · 130
-    отзывов В корзину
+  name: 11% 179,99 ₽ Напиток Фрутмотив Ice Tea Зеленый чай Клубника и алоэ вера 1.5л
+    4.8 · 131 отзыв В корзину
   url: https://magnit.ru/product/1000584862-frutmotiv_icetea_nap_zel_chay_klubnika_aloe_1_5l?shopCode=992301&shopType=dostavka
 - id: item_a33d0f5b92b8
   group: Холодный чай и кофе
-  name: 20% 99.99 ₽ Напиток Фрутмотив Ice Tea Чай черный холодный Лесные ягоды 500мл
+  name: 20% 99,99 ₽ Напиток Фрутмотив Ice Tea Чай черный холодный Лесные ягоды 500мл
     4.8 · 1 отзыв В корзину
   url: https://magnit.ru/product/1000514567-frutmotiv_icetea_napitok_chern_chay_lesnye_yagody_0_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_85a7a07bd109
@@ -910,7 +912,8 @@ products:
   url: https://magnit.ru/product/1521515002-svyatoy_istochnik_pitev_voda_negaz_1_5l_pl_but_ids_borjomi_6?shopCode=992301&shopType=dostavka
 - id: item_71061667b75a
   group: Вода
-  name: Негазированная детская вода Черноголовка Gipopo 1.5л 4.8 · 20 отзывов В корзину
+  name: 16% 65,99 ₽ Негазированная детская вода Черноголовка Gipopo 1.5л 4.9 · 20
+    отзывов В корзину
   url: https://magnit.ru/product/8000063382-chernogolovka_gipopo_voda_detskaya_negaz_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_b6fd16ac340a
   group: Вода
@@ -924,7 +927,7 @@ products:
   url: https://magnit.ru/product/1000453596-tbau_premium_voda_min_prirodnaya_pitevaya_negaz_0_5l_st_b?shopCode=992301&shopType=dostavka
 - id: item_53c7527632fc
   group: Вода
-  name: Вода Бештау минеральная газированная 1л 4.9 · 22 отзыва В корзину
+  name: Вода Бештау минеральная газированная 1л 4.8 · 22 отзыва В корзину
   url: https://magnit.ru/product/1000573511-beshtau_voda_mineralnaya_gaz_1_l_pl_but_akva_vayt?shopCode=992301&shopType=dostavka
 - id: item_81928f93567b
   group: Вода
@@ -937,7 +940,8 @@ products:
   url: https://magnit.ru/product/1000519070-svyatoy_istochnik_voda_sok_tsitrus_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_555a33ccd644
   group: Вода
-  name: Негазированная детская вода Черноголовка Gipopo 330мл 5 · 15 отзывов В корзину
+  name: 31% 43,99 ₽ Негазированная детская вода Черноголовка Gipopo 330мл 5 · 15 отзывов
+    В корзину
   url: https://magnit.ru/product/8000063385-chernogolovka_gipopo_voda_detskaya_negaz_0_33l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_34c92add0950
   group: Вода
@@ -960,12 +964,12 @@ products:
 - id: item_855d784769b1
   group: Вода
   name: Вода Аллея источников №17 питьевая минеральная лечебная газированная 1.5л
-    4.8 · 73 отзыва В корзину
+    5 · 74 отзыва В корзину
   url: https://magnit.ru/product/1000082878-voda_alleya_istochnikov_17_mineralnaya_lechebnaya_gazirovannaya_1_5l?shopCode=992301&shopType=dostavka
 - id: item_616ba16ae1e8
   group: Вода
-  name: Вода Горячий ключ №2000 минеральная столовая газированная 1л 4.9 · 40 отзывов
-    В корзину
+  name: 17% 57,99 ₽ Вода Горячий ключ №2000 минеральная столовая газированная 1л 4.8
+    · 40 отзывов В корзину
   url: https://magnit.ru/product/1000460470-goryachiy_klyuch_2000_voda_miner_stolovaya_prirod_gaz_1l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_296dc8ad6da1
   group: Вода
@@ -996,15 +1000,15 @@ products:
   url: https://magnit.ru/product/1000108667-mors_frutonyanya_klyukva_i_malina_200ml?shopCode=992301&shopType=dostavka
 - id: item_7eb3ea64087d
   group: Соки
-  name: 55% 99,98 ₽ Ягодный морс с 5 месяцев Фрутоняня 200мл 5 · 35 отзывов В корзину
+  name: 55% 99,98 ₽ Ягодный морс с 5 месяцев Фрутоняня 200мл 4.9 · 35 отзывов В корзину
   url: https://magnit.ru/product/1000108792-frutonyanya_mors_klyukva_chernika_vishnya_0_2l_t_pak_progress_18?shopCode=992301&shopType=dostavka
 - id: item_866d124b3b3d
   group: Соки
-  name: Сок Яблоко-персик с 5 месяцев Фрутоняня 200мл 5 · 71 отзыв В корзину
+  name: Сок Яблоко-персик с 5 месяцев Фрутоняня 200мл 4.9 · 71 отзыв В корзину
   url: https://magnit.ru/product/1518500053-frutonyanya_sok_yabloko_persik_b_sakh_0_2l_t_pak_progress_18?shopCode=992301&shopType=dostavka
 - id: item_5e94b9f5a795
   group: Соки
-  name: Сок Сады Придонья Яблоко-виноград 200мл 4.9 · 127 отзывов В корзину
+  name: Сок Яблоко-виноград Сады Придонья 200мл 5 · 128 отзывов В корзину
   url: https://magnit.ru/product/9899996047-sok_sady_pridonya_yabloko_i_vinograd_200ml?shopCode=992301&shopType=dostavka
 - id: item_224fbe9991cd
   group: Соки
@@ -1020,7 +1024,7 @@ products:
   url: https://magnit.ru/product/1000201235-nektar_frutonyanya_yabloko_i_vishnya_500ml?shopCode=992301&shopType=dostavka
 - id: item_2c52ddfabb72
   group: Соки
-  name: Сок из яблока и вишня с 5 месяцев Фрутоняня 200мл 4.9 · 55 отзывов В корзину
+  name: Сок из яблока и вишня с 5 месяцев Фрутоняня 200мл 5 · 55 отзывов В корзину
   url: https://magnit.ru/product/1000199578-sok_frutonyanya_yabloko_i_vishnya_200ml?shopCode=992301&shopType=dostavka
 - id: item_c18a60e62caa
   group: Соки
@@ -1028,7 +1032,7 @@ products:
   url: https://magnit.ru/product/1000569652-frutonyanya_nektar_yabloko_vinograd_0_5l_t_pak?shopCode=992301&shopType=dostavka
 - id: item_63a4219131e4
   group: Соки
-  name: Сок Сады Придонья Яблоко-ананас 200мл 4.4 · 1 отзыв В корзину
+  name: Сок Сады Придонья Яблоко-ананас 200мл 4.5 · 1 отзыв В корзину
   url: https://magnit.ru/product/3279250001-sok_sady_pridonya_yabloko_ananas_200ml?shopCode=992301&shopType=dostavka
 - id: item_947ee3a0db65
   group: Соки
@@ -1036,16 +1040,16 @@ products:
   url: https://magnit.ru/product/1000097085-sok_frutonyanya_pryamogo_otzhima_yabloko_200ml?shopCode=992301&shopType=dostavka
 - id: item_c235b663f0f4
   group: Напитки
-  name: 23% 209,99 ₽ Нектар Апельсиновый Premiere of Taste 1л 4.6 · 213 отзывов В
+  name: 23% 209,99 ₽ Нектар Апельсиновый Premiere of Taste 1л 4.4 · 225 отзывов В
     корзину
   url: https://magnit.ru/product/1000526133-premiere_of_taste_nektar_apelsinovyy_1l_st_but?shopCode=992301&shopType=dostavka
 - id: item_26448b638186
   group: Напитки
-  name: 14% 169,99 ₽ Нектар вишнёвый Premiere of taste 1л 4.6 · 34 отзыва В корзину
+  name: 14% 169,99 ₽ Нектар вишнёвый Premiere of taste 1л 4.7 · 35 отзывов В корзину
   url: https://magnit.ru/product/1000572479-premiere_of_taste_nektar_vishnyevyy_bez_myakoti_1l_infud?shopCode=992301&shopType=dostavka
 - id: item_3e1543eae3ac
   group: Напитки
-  name: 12% 79,99 ₽ Напиток с кусочками алоэ Eastrail 500мл 4.9 · 5 отзывов В корзину
+  name: Напиток с кусочками алоэ Eastrail 500мл 4.9 · 5 отзывов В корзину
   url: https://magnit.ru/product/8000140788-eastrail_napitok_s_kusochkami_aloe_0_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_0ca52310ae4b
   group: Вода и напитки — дополнительный каталог
@@ -1061,8 +1065,8 @@ products:
   url: https://magnit.ru/product/1000564880-chernogolovka_napitok_krasn_vinograd_b_a_sil_gaz_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_3de33024a35b
   group: Напитки
-  name: 17% 39,99 ₽ Вода Только вода питьевая артезианская негазированная 1,5л 4.8
-    · 59 отзывов В корзину
+  name: Вода Только вода питьевая артезианская негазированная 1,5л 4.9 · 59 отзывов
+    В корзину
   url: https://magnit.ru/product/1000215135-tolko_pitevaya_voda_arteziansk_negaz_1_5l_pl_but_eko_lab_6?shopCode=992301&shopType=dostavka
 - id: item_688a0f591448
   group: Напитки
@@ -1076,7 +1080,7 @@ products:
   url: https://magnit.ru/product/8000114075-dobryy_kisloe_yabloko_b_a_s_g_1l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_5322ce99c83b
   group: Напитки
-  name: 18% 79,99 ₽ Напиток Тетя Груша 1.5л 4.9 · 92 отзыва В корзину
+  name: Напиток Тетя Груша 1.5л 4.8 · 93 отзыва В корзину
   url: https://magnit.ru/product/1000114126-tetya_grusha_napitok_gaz_1_5l_pl_but_stavropolskiy_pz_6?shopCode=992301&shopType=dostavka
 - id: item_d316819d5f73
   group: Напитки
@@ -1084,7 +1088,8 @@ products:
   url: https://magnit.ru/product/1000468752-chernogolovka_napitok_b_a_sil_gaz_kola_b_sakhara_1_5l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_e5625d8f0781
   group: Напитки
-  name: 29% 129,99 ₽ Напиток Любимый сокосодержащий Черника 950мл 5 · 1 отзыв В корзину
+  name: 29% 129,99 ₽ Напиток Любимый сокосодержащий Черника 950мл 4.3 · 1 отзыв В
+    корзину
   url: https://magnit.ru/product/1000397878-lyubimyy_napitok_sokosoderzhashchiy_chernika_0_95l_t_p?shopCode=992301&shopType=dostavka
 - id: item_57df22bff812
   group: Напитки
@@ -1092,9 +1097,9 @@ products:
     В корзину
   url: https://magnit.ru/product/1000198351-dobryy_nektar_derevenskie_yablochki_2l_t_pak_multon_6?shopCode=992301&shopType=dostavka
 - id: item_b99e89d56351
-  group: Лимонады и газировка
-  name: Газированный напиток со вкусом лайма лимона и мяты Laimon Fresh 1.3л 4.9 ·
-    75 отзывов В корзину
+  group: Вода и напитки — дополнительный каталог
+  name: 24% 179,99 ₽ Газированный напиток со вкусом лайма лимона и мяты Laimon Fresh
+    1.3л 4.9 · 75 отзывов В корзину
   url: https://magnit.ru/product/8000138140-laimon_fresh_napitok_b_a_laym_limon_myata_sil_gaz_1_3l?shopCode=992301&shopType=dostavka
 - id: item_cee681c9fb7a
   group: Лимонады и газировка
@@ -1117,23 +1122,23 @@ products:
   url: https://magnit.ru/product/8000150315-zvonko_classic_napitok_tarkhun_klubnika_myata_0_4l_st_but?shopCode=992301&shopType=dostavka
 - id: item_5ff0e21be9d5
   group: Лимонады и газировка
-  name: Газированный напиток груша персик и цветы вишни Черноголовка 450мл 4.8 · 5
-    отзывов В корзину
+  name: 21% 104,99 ₽ Газированный напиток груша персик и цветы вишни Черноголовка
+    450мл 4.7 · 5 отзывов В корзину
   url: https://magnit.ru/product/8000110302-chernogolovka_nap_b_a_gaz_grusha_persik_tsv_vishni_0_45l_zh_b?shopCode=992301&shopType=dostavka
 - id: item_d3d2054a8bdc
   group: Лимонады и газировка
   name: 33% 129,99 ₽ Напиток газированный со вкусом вишни и японской сливы Frustyle
-    1л 4.6 · 79 отзывов В корзину
+    1л 4.7 · 81 отзыв В корзину
   url: https://magnit.ru/product/8000104233-frustyle_napitok_b_a_vish_yapon_sliva_s_g_1l_pl_but_pepsiko?shopCode=992301&shopType=dostavka
 - id: item_4c98c4f32972
   group: Лимонады и газировка
-  name: 36% 109,99 ₽ Газированный напиток Milky Soda со вкусом винограда Brandice
-    250мл 4.5 · 51 отзыв В корзину
+  name: Газированный напиток Milky Soda со вкусом винограда Brandice 250мл 4.8 · 61
+    отзыв В корзину
   url: https://magnit.ru/product/8000120720-brandice_napitok_milky_soda_vinograd_gaz_0_25l_zh_b?shopCode=992301&shopType=dostavka
 - id: item_6cb1b16d932b
   group: Лимонады и газировка
-  name: 36% 109,99 ₽ Газированный напиток Milky Soda со вкусом дыни Brandice 250мл
-    4.8 · 39 отзывов В корзину
+  name: Газированный напиток Milky Soda со вкусом дыни Brandice 250мл 4.7 · 46 отзывов
+    В корзину
   url: https://magnit.ru/product/8000120719-brandice_napitok_milky_soda_dynya_gaz_0_25l_zh_b?shopCode=992301&shopType=dostavka
 - id: item_6db78b889790
   group: Вода и напитки — дополнительный каталог
@@ -1157,7 +1162,7 @@ products:
   url: https://magnit.ru/product/1000141774-napitok_lyubimyy_vishnya_i_chereshnya_950ml?shopCode=992301&shopType=dostavka
 - id: item_ec5922d8d439
   group: Вода и напитки — дополнительный каталог
-  name: Напиток Добрый Cola без сахара 1л 4.9 · 304 отзыва В корзину
+  name: Напиток Добрый Cola без сахара 1л 4.9 · 314 отзывов В корзину
   url: https://magnit.ru/product/1000456968-dobryy_napitok_kola_b_sakh_b_a_s_g_1l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_8f11065eaf2a
   group: Вода и напитки — дополнительный каталог
@@ -1165,7 +1170,7 @@ products:
   url: https://magnit.ru/product/1000456964-dobryy_napitok_kola_b_a_s_g_1l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_21691af96e0d
   group: Вода и напитки — дополнительный каталог
-  name: 10% 99,99 ₽ Напиток Псыж со вкусом Гранат 1л 4.8 · 634 отзыва В корзину
+  name: 10% 99,99 ₽ Напиток Псыж со вкусом Гранат 1л 4.9 · 639 отзывов В корзину
   url: https://magnit.ru/product/1000561911-psyzh_napitok_gaz_vkus_granat_1l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_51eb7aefeac5
   group: Вода и напитки — дополнительный каталог
@@ -1182,7 +1187,7 @@ products:
   url: https://magnit.ru/product/1000549824-dobryy_kola_malina_b_a_s_g_1l_pl_but_multon_partners?shopCode=992301&shopType=dostavka
 - id: item_6a31087d3e95
   group: Вода и напитки — дополнительный каталог
-  name: 10% 99,99 ₽ Напиток Псыж со вкусом Манго 1л 4.7 · 437 отзывов В корзину
+  name: 10% 99,99 ₽ Напиток Псыж со вкусом Манго 1л 4.8 · 443 отзыва В корзину
   url: https://magnit.ru/product/1000561912-psyzh_napitok_gaz_vkus_mango_1l_pl_but?shopCode=992301&shopType=dostavka
 - id: item_b932abad23ce
   group: Вода и напитки — дополнительный каталог
@@ -1200,3 +1205,136 @@ products:
   group: Вода и напитки — дополнительный каталог
   name: Напиток Кола со вкусом дыни Добрый 1л 4.7 · 46 отзывов В корзину
   url: https://magnit.ru/product/8000113338-dobryy_kola_dynya_b_a_s_g_1l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_225faf2a9039
+  group: Вода
+  name: Вода минеральная газированная Borjomi 500мл 4.9 · 138 отзывов В корзину
+  url: https://magnit.ru/product/1000108428-voda_borjomi_mineralnaya_gazirovannaya_500ml?shopCode=992301&shopType=dostavka
+- id: item_0a6dab002c69
+  group: Напитки
+  name: 14% 69,99 ₽ Вода Gorji Минеральная газированная 1л 5 · 230 отзывов В корзину
+  url: https://magnit.ru/product/1000459617-gorji_mineralnaya_voda_gaz_1l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_b1f40c5a523a
+  group: Вода
+  name: Вода Аллея источников №4 питьевая минеральная лечебная газированная 1.5л 4.7
+    · 4 отзыва В корзину
+  url: https://magnit.ru/product/1000082877-voda_alleya_istochnikov_4_mineralnaya_lechebnaya_gazirovannaya_1_5l?shopCode=992301&shopType=dostavka
+- id: item_228fdfe421bd
+  group: Соки
+  name: Сок Сады Придонья Яблоко Персик 125мл 5 · 2 отзыва В корзину
+  url: https://magnit.ru/product/1059990377-sok_sady_pridonya_yabloko_persik_125ml?shopCode=992301&shopType=dostavka
+- id: item_754cd2150729
+  group: Соки
+  name: 15% 94,99 ₽ Морс клюква-черника-вишня Фруто 500мл 5 · 5 отзывов В корзину
+  url: https://magnit.ru/product/1000154616-frutonyanya_mors_klyukva_chernika_vishnya_0_5l_t_pak_progress_15?shopCode=992301&shopType=dostavka
+- id: item_0513cf23ba2a
+  group: Соки
+  name: 15% 94,99 ₽ Нектар Фрутоняня яблоко ананас 500мл 4.9 · 1 отзыв В корзину
+  url: https://magnit.ru/product/1000569655-frutonyanya_nektar_yabloko_ananas_0_5l_t_pak?shopCode=992301&shopType=dostavka
+- id: item_35ea57da77e2
+  group: Напитки
+  name: 22% 199,99 ₽ Сок гранатовый Premiere of taste 1л 4.9 · 566 отзывов В корзину
+  url: https://magnit.ru/product/1000523767-premiere_of_taste_sok_granatovyy_1l_st_but?shopCode=992301&shopType=dostavka
+- id: item_d978875559b5
+  group: Напитки
+  name: 43% 159,99 ₽ Напиток сокосодержащий Рождественский коктейль Мой 950мл Нет
+    отзывов В корзину
+  url: https://magnit.ru/product/8000170317-moy_nap_sok_sod_rozhdestvenskiy_koktel_0_95l_t_pak?shopCode=992301&shopType=dostavka
+- id: item_674c4f77b76b
+  group: Напитки
+  name: 23% 259,99 ₽ Гранатовый сок Кубаночка 1л 5 Нет отзывов В корзину
+  url: https://magnit.ru/product/8000063164-kubanochka_sok_granat_1l_t_pak_grand_star?shopCode=992301&shopType=dostavka
+- id: item_497796267954
+  group: Напитки
+  name: 32% 102,99 ₽ Нектар Мой мультифруктовый 950мл 4.9 · 107 отзывов В корзину
+  url: https://magnit.ru/product/1000035373-moy_nektar_multifruktovyy_0_95l?shopCode=992301&shopType=dostavka
+- id: item_c6548f983f3e
+  group: Напитки
+  name: 43% 159,99 ₽ Напиток сокосодержащий Пряный виноград Мой 950мл Нет отзывов
+    В корзину
+  url: https://magnit.ru/product/8000170316-moy_nap_sok_sod_pryanyy_vinograd_0_95l_t_pak?shopCode=992301&shopType=dostavka
+- id: item_3d05366b529a
+  group: Напитки
+  name: 19% 199,99 ₽ Квас Домашний живой Яснодар 1.5л 5 · 10 отзывов В корзину
+  url: https://magnit.ru/product/8000063701-yasnodar_kvas_domashniy_zhivoy_1_5l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_466e2d5cfa8d
+  group: Напитки
+  name: 29% 129,99 ₽ Напиток Любимый Виноградный дуэт 950мл 4.9 · 4 отзыва В корзину
+  url: https://magnit.ru/product/1000239162-lyubimyy_napitok_vinograd_bez_myakoti_ne_soderzhit_0_95l_tetra_pak_ooo_lebedyanskiy_12?shopCode=992301&shopType=dostavka
+- id: item_3fd860956176
+  group: Напитки
+  name: Нектар Дивный Сад Яблочный 200мл 4.5 · 3 отзыва В корзину
+  url: https://magnit.ru/product/1000439327-divnyy_sad_nektar_yablochnyy_0_2l?shopCode=992301&shopType=dostavka
+- id: item_383235e76f1f
+  group: Напитки
+  name: 32% 102,99 ₽ Нектар Мой вишня-яблоко 950мл 4.8 · 106 отзывов В корзину
+  url: https://magnit.ru/product/1000035379-moy_nektar_vishnya_yabloko_0_95l?shopCode=992301&shopType=dostavka
+- id: item_27a2552dba38
+  group: Лимонады и газировка
+  name: 11% 179,99 ₽ Напиток газированный дикая вишня ежевика и макадамия Laimon Fresh
+    1.3л 4.8 · 3 отзыва В корзину
+  url: https://magnit.ru/product/8000138533-laimon_fresh_nap_dik_vishn_ezhevika_makadam_1_3l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_32e18ae42627
+  group: Лимонады и газировка
+  name: 14% 93,99 ₽ Напиток Бавария Тархун 500мл 4.7 · 52 отзыва В корзину
+  url: https://magnit.ru/product/1000338935-bavariya_napitok_tarkhuna_bezalkogolnyy_silnogazirovannyy_0_5l_steklyannaya_butylka_ooo_agrofirma_fa?shopCode=992301&shopType=dostavka
+- id: item_3e4444987294
+  group: Холодный чай и кофе
+  name: 9% 219,99 ₽ Холодный Чай зеленый с помело Чай Пи 500мл 5 · 144 отзыва В корзину
+  url: https://magnit.ru/product/8000127964-chay_pi_kholodnyy_chay_zelenyy_s_pomelo_0_5l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_942436d8a30c
+  group: Вода и напитки — дополнительный каталог
+  name: 37% 159,99 ₽ Напиток Фрутмотив Ягодный микс 1.5л 4.8 · 227 отзывов В корзину
+  url: https://magnit.ru/product/1000487843-frutmotiv_napitok_sok_soderzh_yagodnyy_miks_negaz_1_5l?shopCode=992301&shopType=dostavka
+- id: item_5ea6a8a772be
+  group: Вода и напитки — дополнительный каталог
+  name: Напиток Lucky Days Чай зеленый холодный Манго 1л 4.8 · 273 отзыва В корзину
+  url: https://magnit.ru/product/1000511724-lucky_days_kholodn_chay_zelen_mango_1l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_736cb9916c90
+  group: Вода и напитки — дополнительный каталог
+  name: 10% 99,99 ₽ Напиток Cool Cola ба Cherry 1л 4.9 · 67 отзывов В корзину
+  url: https://magnit.ru/product/1000486187-cool_cola_napitok_b_a_cherry_sil_gaz_pl_but_1l_ochakovo?shopCode=992301&shopType=dostavka
+- id: item_af6d40973bbe
+  group: Вода и напитки — дополнительный каталог
+  name: 10% 99,99 ₽ Напиток Cool Cola 1л 4.7 · 156 отзывов В корзину
+  url: https://magnit.ru/product/1000457244-cool_cola_napitok_b_a_sil_gaz_1l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_0c591b00fbd1
+  group: Вода и напитки — дополнительный каталог
+  name: 21% 139,99 ₽ Нектар Магнит Морковный 1л 4.9 · 85 отзывов В корзину
+  url: https://magnit.ru/product/1000529749-magnit_nektar_morkovnyy_1l_st_but?shopCode=992301&shopType=dostavka
+- id: item_888965ee4615
+  group: Вода и напитки — дополнительный каталог
+  name: 10% 99,99 ₽ Напиток Fancy 1л 4.9 Нет отзывов В корзину
+  url: https://magnit.ru/product/1000457245-fancy_napitok_b_a_sil_gaz_1l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_97ec8d0f1553
+  group: Вода и напитки — дополнительный каталог
+  name: 10% 99,99 ₽ Напиток Street 1л 4.8 · 2 отзыва В корзину
+  url: https://magnit.ru/product/1000457246-street_napitok_b_a_sil_gaz_1l_pl_but?shopCode=992301&shopType=dostavka
+- id: item_d193e7effa88
+  group: Вода и напитки — дополнительный каталог
+  name: 28% 55,99 ₽ Вода газированная Хрустальная 500мл 4.8 Нет отзывов В корзину
+  url: https://magnit.ru/product/8000060713-khrustalnaya_voda_pitevaya_gaz_0_5l_pl_but_baltika?shopCode=992301&shopType=dostavka
+- id: item_5b5b4e5d0beb
+  group: Вода и напитки — дополнительный каталог
+  name: 22% 179,99 ₽ Кофейный напиток Vinut Iced Coffe 250мл 4.6 · 2 отзыва В корзину
+  url: https://magnit.ru/product/8000071663-vinut_kofeynyy_napitok_iced_coffe_0_25l_zh_b_vetnam?shopCode=992301&shopType=dostavka
+- id: item_80aba26cf873
+  group: Вода и напитки — дополнительный каталог
+  name: Напиток газированный Лимонад аджарский мандарин Borjomi Limonati 330мл 4.6
+    · 11 отзывов В корзину
+  url: https://magnit.ru/product/1000521751-limonati_by_borjomi_napitok_gaz_b_a_mandarin_0_33l_zh_b?shopCode=992301&shopType=dostavka
+- id: item_b174883a096d
+  group: Вода и напитки — дополнительный каталог
+  name: 22% 179,99 ₽ Кофейный напиток Vinut Latte 250мл 4.8 Нет отзывов В корзину
+  url: https://magnit.ru/product/8000071664-vinut_kofeynyy_napitok_latte_0_25l_zh_b_vetnam?shopCode=992301&shopType=dostavka
+- id: item_184012c2378b
+  group: Вода и напитки — дополнительный каталог
+  name: 22% 179,99 ₽ Кофейный напиток Vinut Cappuccino 250мл 4.6 · 2 отзыва В корзину
+  url: https://magnit.ru/product/8000071665-vinut_kofeynyy_napitok_cappuccino_0_25l_zh_b_vetnam?shopCode=992301&shopType=dostavka
+- id: item_f53b3f2c9ae9
+  group: Вода и напитки — дополнительный каталог
+  name: Напиток газированный Тархун Borjomi Limonati 330мл 4.9 · 5 отзывов В корзину
+  url: https://magnit.ru/product/1000521752-limonati_by_borjomi_napitok_gaz_b_a_tarkhun_0_33l_zh_b?shopCode=992301&shopType=dostavka
+- id: item_8312bd4c0134
+  group: Вода и напитки — дополнительный каталог
+  name: Напиток газированный Цитрус Borjomi Limonati 330мл 4.5 · 6 отзывов В корзину
+  url: https://magnit.ru/product/1000521754-limonati_by_borjomi_napitok_gaz_b_a_tsitrus_0_33l_zh_b?shopCode=992301&shopType=dostavka
